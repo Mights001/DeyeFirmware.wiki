@@ -1,4 +1,4 @@
-# 3PH LV HMI
+# 3PH LV Inverters HMI
 ## [MCU1-3PHV-Ver2001-C040-T3-CK.bin](https://github.com/Mights001/DeyeFirmware/blob/main/HMI/3PH/LV/MCU1-3PHV-Ver2001-C040-T3-CK.bin)
 
 Released:
