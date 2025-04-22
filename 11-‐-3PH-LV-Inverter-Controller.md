@@ -107,13 +107,13 @@ Changelog:
 Released:
 
 Changelog:
+- MPPT Scanning added
 
 ## [MCU2_SG12KLP3-V200x-1170-0322.bin](https://github.com/Mights001/DeyeFirmware/blob/main/Controller/3PH/LV/MCU2_SG12KLP3-V200x-1170-0322.bin)
 
 Released:
 
 Changelog:
-- ?MPPT Scanning added?
 - Optimized remote mode 1105=5SOC and power conflict situation, as well as local maximum selling power and maximum photovoltaic power conflict situation
 - Remote mode increases power control at the grid end by 1104=2
 - When in no bat mode, the PV starts slowly, and the duty cycle will keep the PV low because the PV optimizer does not start
