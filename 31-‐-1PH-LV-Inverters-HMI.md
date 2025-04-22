@@ -1,4 +1,4 @@
-# 1PH LV HMI
+# 1PH LV Inverters HMI
 
 ## [MCU1-SG-Ver0000-C372-CK.bin](https://github.com/Mights001/DeyeFirmware/blob/main/HMI/1PH/LV/MCU1-SG-Ver0000-C372-CK.bin)
 
