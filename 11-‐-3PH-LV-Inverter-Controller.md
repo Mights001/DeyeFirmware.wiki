@@ -53,6 +53,8 @@ Changelog:
 Released:
 
 Changelog:
+- Verbesserte Kompatibilität mit bestimmten Akkus und Batterie-Management-Systemen (BMS).
+- Behebung von Fehlern und Stabilitätsverbesserungen.
 
 ## [MCU2_SG12KLP3-V200x-1144-1122.bin](https://github.com/Mights001/DeyeFirmware/blob/main/Controller/3PH/LV/MCU2_SG12KLP3-V200x-1144-1122.bin)
 
