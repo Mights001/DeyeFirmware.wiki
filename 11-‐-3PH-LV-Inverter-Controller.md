@@ -1,5 +1,15 @@
 # 3PH LV Inverter Controller
 
+Known changes unsorted:
+- Add Grid settings e.g. VDE 4105
+- Improved Zero Export
+- Min Value Zero Export 20W
+- Cooling FAN behaviour changed 
+- Time of Use - behaviour changed
+- UI Entries added
+- ...
+
+
 ## [MCU2_SG12KLP3-V200x-1121-0903.bin](https://github.com/Mights001/DeyeFirmware/blob/main/Controller/3PH/LV/MCU2_SG12KLP3-V200x-1121-0903.bin)
 
 Released:
