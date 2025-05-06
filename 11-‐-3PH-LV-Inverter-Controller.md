@@ -54,6 +54,7 @@ Released:
 
 Changelog:
 - Grid Settings: 20 Entries
+- Fixed F18 Error if one Grid Phase is missing [*](https://www.photovoltaikforum.com/thread/169125-answer-everything-about-deye-inverters/?postID=3708540#post3708540)
 
 ## [MCU2_SG12KLP3-V200x-1139-0814.bin](https://github.com/Mights001/DeyeFirmware/blob/main/Controller/3PH/LV/MCU2_SG12KLP3-V200x-1139-0814.bin)
 
