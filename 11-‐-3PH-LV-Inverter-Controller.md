@@ -33,6 +33,8 @@ Changelog:
 Released:
 
 Changelog:
+- Grid Settings 11 Entries
+-- VDE 4105 added
 
 ## [MCU2_SG12KLP3-V200x-1128.bin](https://github.com/Mights001/DeyeFirmware/blob/main/Controller/3PH/LV/MCU2_SG12KLP3-V200x-1128.bin)
 
@@ -51,6 +53,7 @@ Changelog:
 Released:
 
 Changelog:
+- Grid Settings: 20 Entries
 
 ## [MCU2_SG12KLP3-V200x-1139-0814.bin](https://github.com/Mights001/DeyeFirmware/blob/main/Controller/3PH/LV/MCU2_SG12KLP3-V200x-1139-0814.bin)
 
