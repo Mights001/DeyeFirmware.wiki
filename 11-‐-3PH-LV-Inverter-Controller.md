@@ -130,7 +130,7 @@ Changelog:
 Released:
 
 Changelog:
-- [AC couple on grid side and AC couple on load side? -->now works if the checkbox "AC coupe on grid side" is set](https://dy-support.org/community/main-forum/neue-einstellung-ac-couple-on-grid-side-bzw-ac-couple-on-load-side/)? 2nd energy meter required?
+- [AC couple on grid side and AC couple on load side?](https://dy-support.org/community/main-forum/neue-einstellung-ac-couple-on-grid-side-bzw-ac-couple-on-load-side/)? 2nd energy meter required? -->-->now works if the checkbox "AC coupe on grid side" is set
 - Optimized remote mode 1105=5SOC and power conflict situation, as well as local maximum selling power and maximum photovoltaic power conflict situation
 - Remote mode increases power control at the grid end by 1104=2
 - When in no bat mode, the PV starts slowly, and the duty cycle will keep the PV low because the PV optimizer does not start
