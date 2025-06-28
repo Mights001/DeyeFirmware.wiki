@@ -69,6 +69,7 @@ Released:
 Changelog:
 - Verbesserte Kompatibilität mit bestimmten Akkus und Batterie-Management-Systemen (BMS).
 - Behebung von Fehlern und Stabilitätsverbesserungen.
+- letzte Firmware, die zählersaldierend ausgleicht, sobald eine Phase über ca.22 A belastet wird (er zieht bei der einen Phase aus dem Netz nach, und speist auf den anderen beiden ein)
 
 ## [MCU2_SG12KLP3-V200x-1144-1122.bin](https://github.com/Mights001/DeyeFirmware/blob/main/Controller/3PH/LV/MCU2_SG12KLP3-V200x-1144-1122.bin)
 
@@ -124,6 +125,7 @@ Released:
 
 Changelog:
 - MPPT Scanning added
+- max. Einspeisung wurde auf 12KW begrenzt, auch wenn Netzparallel ein 2. Wechselrichter hängt. Der Deye reduziert dann auf Gesamteinspeiseleistung 12KW
 
 ## [MCU2_SG12KLP3-V200x-1170-0322.bin](https://github.com/Mights001/DeyeFirmware/blob/main/Controller/3PH/LV/MCU2_SG12KLP3-V200x-1170-0322.bin)
 
