@@ -144,5 +144,15 @@ Released:
 Changelog:
 - [AC couple on grid side and AC couple on load side](https://dy-support.org/community/postid/24259/) available. 
 
+## [MCU2_SG12KLP3-V200x-1175-1127.bin](https://github.com/Mights001/DeyeFirmware/blob/main/Controller/3PH/LV/MCU2_SG12KLP3-V200x-1175-1127.bin)
+Released:
+12/2025
+
+Changelog:
+- Fixed a bug where the power output of meter2 AC_couple was only displayed on the main unit.
+- Fixed a bug that could cause an F20 error during battery activation.
+- Added Belgian and Brazilian power grid standards.
+- Added CT direction definition functionality.
+
 
 
