@@ -22,8 +22,14 @@ Released: September 2023
 ###  C037 + 1144
 Released: Dezember 2023
 
+###  C049 + 1147
+Released: ???
+
 ###  C04D + 1151
 Released: January 2025
 
 ###  C04F + 1170
 Released: April 2025
+
+###  C059 + 1175
+Released: ~ Dezember 2025
