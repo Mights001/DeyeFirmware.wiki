@@ -45,6 +45,7 @@ Released: ~ June 2026
 Especially C072 caused lithium protocol to change from 0 to 65535 by itself.
 Now the latest "less buggy" variant is 1184 and C073.
 [..]
+
 https://dy-support.org/community/postid/37996/
 
 ### C073 + 1184
