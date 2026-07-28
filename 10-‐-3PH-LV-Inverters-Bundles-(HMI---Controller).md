@@ -40,3 +40,14 @@ Released: ~ June 2026
 ###  C072 + 1184
 Released: ~ June 2026
 
+[..]
+1183 and C072 were "pulled back" by Deye, due to bugs reported by users.
+Especially C072 caused lithium protocol to change from 0 to 65535 by itself.
+Now the latest "less buggy" variant is 1184 and C073.
+[..]
+https://dy-support.org/community/postid/37996/
+
+### C073 + 1184
+Released: ~ June 2026
+
+
