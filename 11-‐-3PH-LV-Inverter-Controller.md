@@ -70,12 +70,15 @@ Changelog:
 - Verbesserte Kompatibilität mit bestimmten Akkus und Batterie-Management-Systemen (BMS).
 - Behebung von Fehlern und Stabilitätsverbesserungen.
 - letzte Firmware, die zählersaldierend ausgleicht, sobald eine Phase über ca.22 A belastet wird (er zieht bei der einen Phase aus dem Netz nach, und speist auf den anderen beiden ein)
+- Quiet fan behavior in Bypass/NoBatt mode.
 
 ## [MCU2_SG12KLP3-V200x-1144-1122.bin](https://github.com/Mights001/DeyeFirmware/blob/main/Controller/3PH/LV/MCU2_SG12KLP3-V200x-1144-1122.bin)
 
 Released:
 
 Changelog:
+- Still quiet fan behavior
+
 
 ## [MCU2_SG12KLP3-V200x-1144-1808.bin](https://github.com/Mights001/DeyeFirmware/blob/main/Controller/3PH/LV/MCU2_SG12KLP3-V200x-1144-1808.bin)
 
