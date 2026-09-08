@@ -160,5 +160,24 @@ Changelog:
 - Added Belgian and Brazilian power grid standards.
 - Added CT direction definition functionality.
 
+## [MCU2_SG12KLP3-V200x-1183-0612.bin](https://github.com/Mights001/DeyeFirmware/blob/main/Controller/3PH/LV/MCU2_SG12KLP3-V200x-1183-0612.bin)
+Released: ?/2026
 
+Changelog:
+- negative Zero Export setable on LCD but ineffective; config wiped on update; higher idle consumption (+0.3 kWh/day).
+- F23 errors (every 10 min to 2-3x/day);
+- higher idle consumption (+0.3 kWh/day).
+- Reportedly recalled by support due to customer issues
+- config wiped on update.
+
+## [MCU2_SG12KLP3-V200x-1184-0627.bin](https://github.com/Mights001/DeyeFirmware/blob/main/Controller/3PH/LV/MCU2_SG12KLP3-V200x-1184-0627.bin)
+
+Released: ?/2026
+
+Changelog:
+- Support claims F23 bug from 1183 is resolved.
+- Reports of persistent F55/F21 errors on SUN-15K; 
+- battery won't load via Grid or PV; 
+- HMI reboot when opening settings menu (with C05F); 
+- config wiped on update.
 
