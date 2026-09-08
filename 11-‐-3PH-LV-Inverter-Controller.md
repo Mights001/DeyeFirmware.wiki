@@ -143,6 +143,9 @@ Released: 05/2025
 
 Changelog:
 - [AC couple on grid side and AC couple on load side](https://dy-support.org/community/postid/24259/) available. 
+- **Zero Export Bug** reported on some setups. **Poor/sluggish regulation** when using "MI Input", "AC Couple on Grid Side", or "AC Couple on Load Side".
+- 1172/C050 combination described positively by some users without AC Coupling; 
+- Mixed reports / Reportedly recalled initially
 
 ## [MCU2_SG12KLP3-V200x-1175-1127.bin](https://github.com/Mights001/DeyeFirmware/blob/main/Controller/3PH/LV/MCU2_SG12KLP3-V200x-1175-1127.bin)
 Released:
