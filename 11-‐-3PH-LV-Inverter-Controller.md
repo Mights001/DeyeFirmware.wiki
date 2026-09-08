@@ -139,7 +139,7 @@ Changelog:
 
 ## [MCU2_SG12KLP3-V200x-1172-Austria-0408.bin](https://github.com/Mights001/DeyeFirmware/blob/main/Controller/3PH/LV/MCU2_SG12KLP3-V200x-1172-Austria-0408.bin)
 
-Released: May 2025
+Released: 05/2025
 
 Changelog:
 - [AC couple on grid side and AC couple on load side](https://dy-support.org/community/postid/24259/) available. 
