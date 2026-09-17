@@ -53,5 +53,6 @@ Released:
 
 Changelog:
 
-
+## C05F
+- 17.09.26: is currently used by Deye in combination with MCU1184 for official upgrades
 
